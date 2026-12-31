@@ -1,0 +1,4 @@
+centrum_dokumentow/
+├── prototyp.py
+└── .streamlit/
+    └── config.toml
