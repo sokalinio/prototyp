@@ -1,0 +1,10 @@
+config.toml
+
+```
+[theme]
+primaryColor = "#003574"
+backgroundColor = "#F6F7F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#111318"
+font = "sans serif"
+```
